@@ -1,0 +1,6 @@
+Petal Length is the strongest predictor of species classification.
+Petal Width is the second most important feature.
+Iris Setosa is clearly separable from the other species.
+Versicolor and Virginica share overlapping characteristics.
+Petal features contribute more to classification than sepal features.
+Random Forest effectively captures non-linear relationships among floral measurements.
